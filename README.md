@@ -38,6 +38,14 @@ All processing is done securely, ensuring:
 ## 🔗 Try It Now
 
 👉 https://downloat.com
+👉 https://downloat.com/threads
+👉 https://downloat.com/hashtags
+👉 https://downloat.com/stories
+👉 https://downloat.com/audio
+👉 https://downloat.com/photo
+👉 https://downloat.com/facebook
+
+
 
 ---
 
